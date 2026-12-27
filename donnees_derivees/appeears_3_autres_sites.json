@@ -1,0 +1,1601 @@
+{
+ "params": {
+  "dates": [
+   {
+    "startDate": "02-18-2000",
+    "endDate": "12-31-2023"
+   }
+  ],
+  "layers": [
+   {
+    "layer": "sur_refl_b01",
+    "product": "MOD09A1.061"
+   },
+   {
+    "layer": "sur_refl_b02",
+    "product": "MOD09A1.061"
+   },
+   {
+    "layer": "sur_refl_b03",
+    "product": "MOD09A1.061"
+   },
+   {
+    "layer": "sur_refl_b04",
+    "product": "MOD09A1.061"
+   },
+   {
+    "layer": "sur_refl_b05",
+    "product": "MOD09A1.061"
+   },
+   {
+    "layer": "sur_refl_b06",
+    "product": "MOD09A1.061"
+   },
+   {
+    "layer": "sur_refl_b07",
+    "product": "MOD09A1.061"
+   },
+   {
+    "layer": "sur_refl_state_500m",
+    "product": "MOD09A1.061"
+   }
+  ],
+  "output": {
+   "format": {
+    "type": "geotiff"
+   }
+  },
+  "coordinates": [
+   {
+    "id": "S0864",
+    "category": "France",
+    "latitude": 44.229,
+    "longitude": 4.02
+   },
+   {
+    "id": "S0977",
+    "category": "USA",
+    "latitude": 46.4575,
+    "longitude": -112.166389
+   },
+   {
+    "id": "S0998",
+    "category": "USA",
+    "latitude": 47.095833,
+    "longitude": -114.414722
+   },
+   {
+    "id": "S0031",
+    "category": "USA",
+    "latitude": 30.481667,
+    "longitude": -101.806667
+   },
+   {
+    "id": "S0814",
+    "category": "USA",
+    "latitude": 43.733056,
+    "longitude": -85.756667
+   },
+   {
+    "id": "S0910",
+    "category": "USA",
+    "latitude": 44.615,
+    "longitude": -107.511389
+   },
+   {
+    "id": "S0268",
+    "category": "USA",
+    "latitude": 36.708611,
+    "longitude": -106.184444
+   },
+   {
+    "id": "S0798",
+    "category": "USA",
+    "latitude": 43.577778,
+    "longitude": -111.06
+   },
+   {
+    "id": "S0857",
+    "category": "USA",
+    "latitude": 44.11,
+    "longitude": -110.684722
+   },
+   {
+    "id": "S0743",
+    "category": "USA",
+    "latitude": 42.533889,
+    "longitude": -108.792222
+   },
+   {
+    "id": "S0762",
+    "category": "USA",
+    "latitude": 42.876944,
+    "longitude": -114.436111
+   },
+   {
+    "id": "S0603",
+    "category": "USA",
+    "latitude": 40.716944,
+    "longitude": -116.138611
+   },
+   {
+    "id": "S0498",
+    "category": "USA",
+    "latitude": 39.486111,
+    "longitude": -111.698889
+   },
+   {
+    "id": "S0679",
+    "category": "USA",
+    "latitude": 41.535556,
+    "longitude": -113.69
+   },
+   {
+    "id": "S0698",
+    "category": "Spain",
+    "latitude": 41.816139,
+    "longitude": 2.84685
+   },
+   {
+    "id": "S0923",
+    "category": "USA",
+    "latitude": 44.753889,
+    "longitude": -109.413056
+   },
+   {
+    "id": "S0731",
+    "category": "USA",
+    "latitude": 42.320278,
+    "longitude": -113.615278
+   },
+   {
+    "id": "S0761",
+    "category": "USA",
+    "latitude": 42.848611,
+    "longitude": -117.606944
+   },
+   {
+    "id": "S0083",
+    "category": "USA",
+    "latitude": 32.865556,
+    "longitude": -98.557222
+   },
+   {
+    "id": "S0486",
+    "category": "USA",
+    "latitude": 39.364444,
+    "longitude": -108.365833
+   },
+   {
+    "id": "S0924",
+    "category": "USA",
+    "latitude": 44.763889,
+    "longitude": -104.428056
+   },
+   {
+    "id": "S0779",
+    "category": "USA",
+    "latitude": 43.253333,
+    "longitude": -111.807778
+   },
+   {
+    "id": "S0727",
+    "category": "USA",
+    "latitude": 42.215,
+    "longitude": -113.964444
+   },
+   {
+    "id": "S0939",
+    "category": "USA",
+    "latitude": 44.943611,
+    "longitude": -116.187778
+   },
+   {
+    "id": "S0452",
+    "category": "USA",
+    "latitude": 39.071389,
+    "longitude": -104.9175
+   },
+   {
+    "id": "S0398",
+    "category": "USA",
+    "latitude": 38.541944,
+    "longitude": -107.687222
+   },
+   {
+    "id": "S0973",
+    "category": "USA",
+    "latitude": 46.396667,
+    "longitude": -84.832778
+   },
+   {
+    "id": "S0952",
+    "category": "USA",
+    "latitude": 45.531111,
+    "longitude": -114.026389
+   },
+   {
+    "id": "S0549",
+    "category": "USA",
+    "latitude": 40.007222,
+    "longitude": -107.569722
+   },
+   {
+    "id": "S0321",
+    "category": "USA",
+    "latitude": 37.504722,
+    "longitude": -108.46
+   },
+   {
+    "id": "S0239",
+    "category": "USA",
+    "latitude": 36.215556,
+    "longitude": -112.060556
+   },
+   {
+    "id": "S0634",
+    "category": "USA",
+    "latitude": 40.968333,
+    "longitude": -117.802222
+   },
+   {
+    "id": "S0928",
+    "category": "USA",
+    "latitude": 44.839444,
+    "longitude": -120.9325
+   },
+   {
+    "id": "S0039",
+    "category": "USA",
+    "latitude": 30.628333,
+    "longitude": -93.822778
+   },
+   {
+    "id": "S0677",
+    "category": "USA",
+    "latitude": 41.452778,
+    "longitude": -109.1875
+   },
+   {
+    "id": "S0802",
+    "category": "USA",
+    "latitude": 43.605556,
+    "longitude": -115.222778
+   },
+   {
+    "id": "S0801",
+    "category": "USA",
+    "latitude": 43.589722,
+    "longitude": -114.299722
+   },
+   {
+    "id": "S1022",
+    "category": "USA",
+    "latitude": 48.520556,
+    "longitude": -120.143056
+   },
+   {
+    "id": "S0379",
+    "category": "USA",
+    "latitude": 38.306944,
+    "longitude": -112.691667
+   },
+   {
+    "id": "S0649",
+    "category": "USA",
+    "latitude": 41.11,
+    "longitude": -114.810833
+   },
+   {
+    "id": "S0971",
+    "category": "USA",
+    "latitude": 46.344722,
+    "longitude": -111.152222
+   },
+   {
+    "id": "S0822",
+    "category": "USA",
+    "latitude": 43.796111,
+    "longitude": -103.443333
+   },
+   {
+    "id": "S0956",
+    "category": "USA",
+    "latitude": 45.692778,
+    "longitude": -113.969722
+   },
+   {
+    "id": "S0593",
+    "category": "USA",
+    "latitude": 40.588333,
+    "longitude": -108.673333
+   },
+   {
+    "id": "S0049",
+    "category": "USA",
+    "latitude": 31.465,
+    "longitude": -100.508333
+   },
+   {
+    "id": "S0786",
+    "category": "USA",
+    "latitude": 43.425,
+    "longitude": -119.331111
+   },
+   {
+    "id": "S0048",
+    "category": "USA",
+    "latitude": 31.441667,
+    "longitude": -94.090278
+   },
+   {
+    "id": "S0861",
+    "category": "USA",
+    "latitude": 44.170556,
+    "longitude": -114.927222
+   },
+   {
+    "id": "S0084",
+    "category": "USA",
+    "latitude": 32.890833,
+    "longitude": -109.325278
+   },
+   {
+    "id": "S0052",
+    "category": "USA",
+    "latitude": 31.505833,
+    "longitude": -99.659722
+   },
+   {
+    "id": "S0739",
+    "category": "France",
+    "latitude": 42.444,
+    "longitude": 8.849
+   },
+   {
+    "id": "S0829",
+    "category": "France",
+    "latitude": 43.834,
+    "longitude": 7.343
+   },
+   {
+    "id": "S0195",
+    "category": "USA",
+    "latitude": 34.989167,
+    "longitude": -106.354444
+   },
+   {
+    "id": "S0393",
+    "category": "USA",
+    "latitude": 38.459444,
+    "longitude": -109.046944
+   },
+   {
+    "id": "S0590",
+    "category": "USA",
+    "latitude": 40.5575,
+    "longitude": -116.690278
+   },
+   {
+    "id": "S0791",
+    "category": "USA",
+    "latitude": 43.504167,
+    "longitude": -110.927778
+   },
+   {
+    "id": "S0652",
+    "category": "USA",
+    "latitude": 41.196389,
+    "longitude": -107.215278
+   },
+   {
+    "id": "S0785",
+    "category": "USA",
+    "latitude": 43.425556,
+    "longitude": -103.591944
+   },
+   {
+    "id": "S0790",
+    "category": "USA",
+    "latitude": 43.479167,
+    "longitude": -104.003056
+   },
+   {
+    "id": "S0422",
+    "category": "USA",
+    "latitude": 38.764444,
+    "longitude": -108.632778
+   },
+   {
+    "id": "S0639",
+    "category": "USA",
+    "latitude": 41.0475,
+    "longitude": -107.808056
+   },
+   {
+    "id": "S0266",
+    "category": "USA",
+    "latitude": 36.6675,
+    "longitude": -105.639722
+   },
+   {
+    "id": "S0045",
+    "category": "USA",
+    "latitude": 31.327778,
+    "longitude": -95.409444
+   },
+   {
+    "id": "S0086",
+    "category": "USA",
+    "latitude": 32.921389,
+    "longitude": -105.835
+   },
+   {
+    "id": "S0444",
+    "category": "USA",
+    "latitude": 38.979167,
+    "longitude": -105.338333
+   },
+   {
+    "id": "S0805",
+    "category": "France",
+    "latitude": 43.619,
+    "longitude": 6.944
+   },
+   {
+    "id": "S0746",
+    "category": "USA",
+    "latitude": 42.561944,
+    "longitude": -109.068056
+   },
+   {
+    "id": "S0430",
+    "category": "USA",
+    "latitude": 38.841111,
+    "longitude": -115.285278
+   },
+   {
+    "id": "S0641",
+    "category": "Spain",
+    "latitude": 41.051505,
+    "longitude": 0.79595
+   },
+   {
+    "id": "S0249",
+    "category": "USA",
+    "latitude": 36.352778,
+    "longitude": -106.295556
+   },
+   {
+    "id": "S0582",
+    "category": "USA",
+    "latitude": 40.472222,
+    "longitude": -116.88
+   },
+   {
+    "id": "S0181",
+    "category": "USA",
+    "latitude": 34.591944,
+    "longitude": -112.044444
+   },
+   {
+    "id": "S0145",
+    "category": "USA",
+    "latitude": 34.179444,
+    "longitude": -107.894722
+   },
+   {
+    "id": "S0543",
+    "category": "Spain",
+    "latitude": 39.941114,
+    "longitude": -5.777401
+   },
+   {
+    "id": "S0767",
+    "category": "USA",
+    "latitude": 42.956111,
+    "longitude": -115.234722
+   },
+   {
+    "id": "S1017",
+    "category": "USA",
+    "latitude": 48.383333,
+    "longitude": -115.566944
+   },
+   {
+    "id": "S0490",
+    "category": "USA",
+    "latitude": 39.425833,
+    "longitude": -105.889167
+   },
+   {
+    "id": "S0527",
+    "category": "USA",
+    "latitude": 39.724167,
+    "longitude": -105.250278
+   },
+   {
+    "id": "S0817",
+    "category": "USA",
+    "latitude": 43.748611,
+    "longitude": -110.623333
+   },
+   {
+    "id": "S0564",
+    "category": "USA",
+    "latitude": 40.267222,
+    "longitude": -105.8325
+   },
+   {
+    "id": "S0244",
+    "category": "USA",
+    "latitude": 36.271389,
+    "longitude": -107.565
+   },
+   {
+    "id": "S0557",
+    "category": "USA",
+    "latitude": 40.155,
+    "longitude": -111.540556
+   },
+   {
+    "id": "S0313",
+    "category": "USA",
+    "latitude": 37.395556,
+    "longitude": -113.263889
+   },
+   {
+    "id": "S0466",
+    "category": "USA",
+    "latitude": 39.251667,
+    "longitude": -105.241111
+   },
+   {
+    "id": "S0251",
+    "category": "USA",
+    "latitude": 36.379444,
+    "longitude": -112.155
+   },
+   {
+    "id": "S0773",
+    "category": "USA",
+    "latitude": 43.164167,
+    "longitude": -112.9475
+   },
+   {
+    "id": "S0614",
+    "category": "USA",
+    "latitude": 40.781111,
+    "longitude": -109.553333
+   },
+   {
+    "id": "S0362",
+    "category": "USA",
+    "latitude": 38.023611,
+    "longitude": -113.541667
+   },
+   {
+    "id": "S0730",
+    "category": "USA",
+    "latitude": 42.312222,
+    "longitude": -113.439444
+   },
+   {
+    "id": "S0942",
+    "category": "USA",
+    "latitude": 45.109167,
+    "longitude": -113.850278
+   },
+   {
+    "id": "S0611",
+    "category": "USA",
+    "latitude": 40.7575,
+    "longitude": -107.853611
+   },
+   {
+    "id": "S0536",
+    "category": "USA",
+    "latitude": 39.844722,
+    "longitude": -105.516389
+   },
+   {
+    "id": "S0638",
+    "category": "Spain",
+    "latitude": 41.0434,
+    "longitude": 0.79741
+   },
+   {
+    "id": "S0709",
+    "category": "Spain",
+    "latitude": 41.917725,
+    "longitude": 0.881323
+   },
+   {
+    "id": "S0344",
+    "category": "USA",
+    "latitude": 37.793889,
+    "longitude": -106.781389
+   },
+   {
+    "id": "S0322",
+    "category": "USA",
+    "latitude": 37.5225,
+    "longitude": -109.889444
+   },
+   {
+    "id": "S0757",
+    "category": "USA",
+    "latitude": 42.783333,
+    "longitude": -117.773056
+   },
+   {
+    "id": "S0984",
+    "category": "USA",
+    "latitude": 46.72,
+    "longitude": -114.358333
+   },
+   {
+    "id": "S0269",
+    "category": "USA",
+    "latitude": 36.713333,
+    "longitude": -105.668611
+   },
+   {
+    "id": "S0841",
+    "category": "USA",
+    "latitude": 43.935278,
+    "longitude": -85.878333
+   },
+   {
+    "id": "S0130",
+    "category": "USA",
+    "latitude": 34.033611,
+    "longitude": -109.452222
+   },
+   {
+    "id": "S0868",
+    "category": "USA",
+    "latitude": 44.270278,
+    "longitude": -117.134722
+   },
+   {
+    "id": "S0278",
+    "category": "USA",
+    "latitude": 36.7,
+    "longitude": -113.7
+   },
+   {
+    "id": "S0267",
+    "category": "USA",
+    "latitude": 36.701667,
+    "longitude": -112.215278
+   },
+   {
+    "id": "S0167",
+    "category": "USA",
+    "latitude": 34.4675,
+    "longitude": -112.266944
+   },
+   {
+    "id": "S0352",
+    "category": "USA",
+    "latitude": 37.903333,
+    "longitude": -111.692222
+   },
+   {
+    "id": "S0177",
+    "category": "USA",
+    "latitude": 34.566111,
+    "longitude": -106.388611
+   },
+   {
+    "id": "S0511",
+    "category": "USA",
+    "latitude": 39.583333,
+    "longitude": -112.0
+   },
+   {
+    "id": "S0663",
+    "category": "Spain",
+    "latitude": 41.311808,
+    "longitude": 1.92399
+   },
+   {
+    "id": "S0842",
+    "category": "USA",
+    "latitude": 43.939444,
+    "longitude": -103.274167
+   },
+   {
+    "id": "S0355",
+    "category": "USA",
+    "latitude": 37.946944,
+    "longitude": -114.3825
+   },
+   {
+    "id": "S0724",
+    "category": "USA",
+    "latitude": 42.196111,
+    "longitude": -112.580278
+   },
+   {
+    "id": "S0003",
+    "category": "USA",
+    "latitude": 26.186944,
+    "longitude": -98.381667
+   },
+   {
+    "id": "S0562",
+    "category": "USA",
+    "latitude": 40.2425,
+    "longitude": -112.769444
+   },
+   {
+    "id": "S0467",
+    "category": "USA",
+    "latitude": 39.2525,
+    "longitude": -106.358611
+   },
+   {
+    "id": "S1006",
+    "category": "USA",
+    "latitude": 47.676944,
+    "longitude": -116.615
+   },
+   {
+    "id": "S0890",
+    "category": "France",
+    "latitude": 44.447,
+    "longitude": 4.463
+   },
+   {
+    "id": "S0518",
+    "category": "USA",
+    "latitude": 39.620556,
+    "longitude": -105.472778
+   },
+   {
+    "id": "S0782",
+    "category": "France",
+    "latitude": 43.35,
+    "longitude": 5.166
+   },
+   {
+    "id": "S0777",
+    "category": "USA",
+    "latitude": 43.220278,
+    "longitude": -110.423056
+   },
+   {
+    "id": "S1014",
+    "category": "USA",
+    "latitude": 48.340833,
+    "longitude": -113.939444
+   },
+   {
+    "id": "S0721",
+    "category": "USA",
+    "latitude": 42.188056,
+    "longitude": -114.492222
+   },
+   {
+    "id": "S0065",
+    "category": "USA",
+    "latitude": 32.457778,
+    "longitude": -97.824167
+   },
+   {
+    "id": "S0407",
+    "category": "USA",
+    "latitude": 38.631944,
+    "longitude": -112.061111
+   },
+   {
+    "id": "S0530",
+    "category": "USA",
+    "latitude": 39.759167,
+    "longitude": -110.914444
+   },
+   {
+    "id": "S0824",
+    "category": "USA",
+    "latitude": 43.807222,
+    "longitude": -104.090556
+   },
+   {
+    "id": "S0964",
+    "category": "USA",
+    "latitude": 46.15,
+    "longitude": -86.836389
+   },
+   {
+    "id": "S0920",
+    "category": "USA",
+    "latitude": 44.722778,
+    "longitude": -109.359444
+   },
+   {
+    "id": "S0546",
+    "category": "Spain",
+    "latitude": 39.943011,
+    "longitude": -5.775145
+   },
+   {
+    "id": "S0054",
+    "category": "USA",
+    "latitude": 31.675,
+    "longitude": -110.88
+   },
+   {
+    "id": "S0944",
+    "category": "USA",
+    "latitude": 45.2425,
+    "longitude": -109.474722
+   },
+   {
+    "id": "S0893",
+    "category": "USA",
+    "latitude": 44.463611,
+    "longitude": -109.668889
+   },
+   {
+    "id": "S0927",
+    "category": "USA",
+    "latitude": 44.820556,
+    "longitude": -107.324722
+   },
+   {
+    "id": "S0787",
+    "category": "USA",
+    "latitude": 43.442222,
+    "longitude": -116.435278
+   },
+   {
+    "id": "S0415",
+    "category": "USA",
+    "latitude": 38.726944,
+    "longitude": -105.0075
+   },
+   {
+    "id": "S0325",
+    "category": "USA",
+    "latitude": 37.547222,
+    "longitude": -113.7175
+   },
+   {
+    "id": "S0710",
+    "category": "France",
+    "latitude": 41.926,
+    "longitude": 8.707
+   },
+   {
+    "id": "S0673",
+    "category": "USA",
+    "latitude": 41.42,
+    "longitude": -109.134722
+   },
+   {
+    "id": "S0475",
+    "category": "USA",
+    "latitude": 39.320556,
+    "longitude": -107.134722
+   },
+   {
+    "id": "S0912",
+    "category": "USA",
+    "latitude": 44.633056,
+    "longitude": -113.266389
+   },
+   {
+    "id": "S0243",
+    "category": "USA",
+    "latitude": 36.261111,
+    "longitude": -115.615833
+   },
+   {
+    "id": "S0756",
+    "category": "USA",
+    "latitude": 42.748333,
+    "longitude": -110.438611
+   },
+   {
+    "id": "S1027",
+    "category": "USA",
+    "latitude": 61.158056,
+    "longitude": -149.773611
+   },
+   {
+    "id": "S0877",
+    "category": "USA",
+    "latitude": 44.318889,
+    "longitude": -108.896389
+   },
+   {
+    "id": "S0737",
+    "category": "USA",
+    "latitude": 42.437222,
+    "longitude": -113.0225
+   },
+   {
+    "id": "S0812",
+    "category": "France",
+    "latitude": 43.711,
+    "longitude": 5.063
+   },
+   {
+    "id": "S0556",
+    "category": "USA",
+    "latitude": 40.135,
+    "longitude": -111.532778
+   },
+   {
+    "id": "S0345",
+    "category": "USA",
+    "latitude": 37.799167,
+    "longitude": -108.793056
+   },
+   {
+    "id": "S0078",
+    "category": "USA",
+    "latitude": 32.779444,
+    "longitude": -105.818889
+   },
+   {
+    "id": "S0541",
+    "category": "USA",
+    "latitude": 39.933889,
+    "longitude": -110.861981
+   },
+   {
+    "id": "S0878",
+    "category": "France",
+    "latitude": 44.342,
+    "longitude": 4.102
+   },
+   {
+    "id": "S0750",
+    "category": "USA",
+    "latitude": 42.651111,
+    "longitude": -108.4475
+   },
+   {
+    "id": "S0230",
+    "category": "USA",
+    "latitude": 36.068611,
+    "longitude": -105.807222
+   },
+   {
+    "id": "S0220",
+    "category": "USA",
+    "latitude": 35.845833,
+    "longitude": -106.613056
+   },
+   {
+    "id": "S0947",
+    "category": "USA",
+    "latitude": 45.352222,
+    "longitude": -109.905833
+   },
+   {
+    "id": "S0722",
+    "category": "USA",
+    "latitude": 42.191667,
+    "longitude": -114.006111
+   },
+   {
+    "id": "S0429",
+    "category": "USA",
+    "latitude": 38.831944,
+    "longitude": -106.2125
+   },
+   {
+    "id": "S0446",
+    "category": "USA",
+    "latitude": 38.98,
+    "longitude": -105.347778
+   },
+   {
+    "id": "S0955",
+    "category": "USA",
+    "latitude": 45.681667,
+    "longitude": -117.206389
+   },
+   {
+    "id": "S0576",
+    "category": "USA",
+    "latitude": 40.376944,
+    "longitude": -108.521944
+   },
+   {
+    "id": "S1013",
+    "category": "USA",
+    "latitude": 48.298611,
+    "longitude": -117.405278
+   },
+   {
+    "id": "S0711",
+    "category": "USA",
+    "latitude": 41.933333,
+    "longitude": -107.33
+   },
+   {
+    "id": "S0250",
+    "category": "USA",
+    "latitude": 36.353056,
+    "longitude": -113.158056
+   },
+   {
+    "id": "S0589",
+    "category": "USA",
+    "latitude": 40.546389,
+    "longitude": -117.575278
+   },
+   {
+    "id": "S0685",
+    "category": "USA",
+    "latitude": 41.655,
+    "longitude": -110.045278
+   },
+   {
+    "id": "S0308",
+    "category": "USA",
+    "latitude": 37.285833,
+    "longitude": -113.399722
+   },
+   {
+    "id": "S0846",
+    "category": "USA",
+    "latitude": 44.022222,
+    "longitude": -109.138611
+   },
+   {
+    "id": "S0166",
+    "category": "USA",
+    "latitude": 34.456389,
+    "longitude": -111.406389
+   },
+   {
+    "id": "S0726",
+    "category": "USA",
+    "latitude": 42.214722,
+    "longitude": -110.73
+   },
+   {
+    "id": "S0164",
+    "category": "USA",
+    "latitude": 34.443889,
+    "longitude": -112.547778
+   },
+   {
+    "id": "S0981",
+    "category": "USA",
+    "latitude": 46.690556,
+    "longitude": -111.739167
+   },
+   {
+    "id": "S0754",
+    "category": "USA",
+    "latitude": 42.723889,
+    "longitude": -102.971667
+   },
+   {
+    "id": "S0832",
+    "category": "USA",
+    "latitude": 43.847222,
+    "longitude": -115.885556
+   },
+   {
+    "id": "S0097",
+    "category": "USA",
+    "latitude": 33.326667,
+    "longitude": -110.766667
+   },
+   {
+    "id": "S0647",
+    "category": "USA",
+    "latitude": 41.0975,
+    "longitude": -109.265278
+   },
+   {
+    "id": "S1012",
+    "category": "USA",
+    "latitude": 48.183611,
+    "longitude": -117.047222
+   },
+   {
+    "id": "S0071",
+    "category": "USA",
+    "latitude": 32.658889,
+    "longitude": -114.751667
+   },
+   {
+    "id": "S0531",
+    "category": "USA",
+    "latitude": 39.777778,
+    "longitude": -111.212222
+   },
+   {
+    "id": "S0235",
+    "category": "USA",
+    "latitude": 36.144167,
+    "longitude": -106.744167
+   },
+   {
+    "id": "S0191",
+    "category": "USA",
+    "latitude": 34.863889,
+    "longitude": -108.176944
+   },
+   {
+    "id": "S1005",
+    "category": "USA",
+    "latitude": 47.650278,
+    "longitude": -108.673889
+   },
+   {
+    "id": "S0540",
+    "category": "USA",
+    "latitude": 39.918611,
+    "longitude": -105.396667
+   },
+   {
+    "id": "S0941",
+    "category": "USA",
+    "latitude": 45.080833,
+    "longitude": -109.395
+   },
+   {
+    "id": "S0295",
+    "category": "USA",
+    "latitude": 37.090556,
+    "longitude": -107.321111
+   },
+   {
+    "id": "S0906",
+    "category": "USA",
+    "latitude": 44.565556,
+    "longitude": -84.089444
+   },
+   {
+    "id": "S0461",
+    "category": "USA",
+    "latitude": 39.159167,
+    "longitude": -105.509444
+   },
+   {
+    "id": "S0368",
+    "category": "USA",
+    "latitude": 38.130833,
+    "longitude": -112.269167
+   },
+   {
+    "id": "S0044",
+    "category": "USA",
+    "latitude": 31.309167,
+    "longitude": -94.825
+   },
+   {
+    "id": "S0995",
+    "category": "USA",
+    "latitude": 47.061667,
+    "longitude": -109.194722
+   },
+   {
+    "id": "S0835",
+    "category": "USA",
+    "latitude": 43.870556,
+    "longitude": -116.7775
+   },
+   {
+    "id": "S0076",
+    "category": "USA",
+    "latitude": 32.762778,
+    "longitude": -95.251944
+   },
+   {
+    "id": "S0797",
+    "category": "USA",
+    "latitude": 43.574444,
+    "longitude": -103.716944
+   },
+   {
+    "id": "S0907",
+    "category": "USA",
+    "latitude": 44.566944,
+    "longitude": -83.968611
+   },
+   {
+    "id": "S0896",
+    "category": "USA",
+    "latitude": 44.482778,
+    "longitude": -103.930556
+   },
+   {
+    "id": "S0331",
+    "category": "USA",
+    "latitude": 37.595,
+    "longitude": -112.208889
+   },
+   {
+    "id": "S0926",
+    "category": "USA",
+    "latitude": 44.8125,
+    "longitude": -117.664722
+   },
+   {
+    "id": "S0067",
+    "category": "USA",
+    "latitude": 32.561667,
+    "longitude": -94.2975
+   },
+   {
+    "id": "S0337",
+    "category": "USA",
+    "latitude": 37.695,
+    "longitude": -104.032778
+   },
+   {
+    "id": "S0183",
+    "category": "USA",
+    "latitude": 34.609167,
+    "longitude": -111.184722
+   },
+   {
+    "id": "S0683",
+    "category": "Spain",
+    "latitude": 41.616579,
+    "longitude": 1.758608
+   },
+   {
+    "id": "S0913",
+    "category": "USA",
+    "latitude": 44.641944,
+    "longitude": -115.6325
+   },
+   {
+    "id": "S0781",
+    "category": "USA",
+    "latitude": 43.345278,
+    "longitude": -103.586667
+   },
+   {
+    "id": "S0510",
+    "category": "USA",
+    "latitude": 39.56,
+    "longitude": -105.986389
+   },
+   {
+    "id": "S0361",
+    "category": "USA",
+    "latitude": 38.015833,
+    "longitude": -111.320278
+   },
+   {
+    "id": "S0194",
+    "category": "USA",
+    "latitude": 34.965556,
+    "longitude": -108.586667
+   },
+   {
+    "id": "S0182",
+    "category": "USA",
+    "latitude": 34.600833,
+    "longitude": -112.540833
+   },
+   {
+    "id": "S0784",
+    "category": "France",
+    "latitude": 43.424,
+    "longitude": 5.999
+   },
+   {
+    "id": "S0227",
+    "category": "USA",
+    "latitude": 35.9,
+    "longitude": -105.89
+   },
+   {
+    "id": "S0950",
+    "category": "USA",
+    "latitude": 45.479444,
+    "longitude": -112.083333
+   },
+   {
+    "id": "S0642",
+    "category": "Spain",
+    "latitude": 41.053092,
+    "longitude": 0.798372
+   },
+   {
+    "id": "S0512",
+    "category": "USA",
+    "latitude": 39.583889,
+    "longitude": -106.786667
+   },
+   {
+    "id": "S0357",
+    "category": "USA",
+    "latitude": 37.990556,
+    "longitude": -112.630833
+   },
+   {
+    "id": "S0445",
+    "category": "USA",
+    "latitude": 38.979167,
+    "longitude": -112.239444
+   },
+   {
+    "id": "S0976",
+    "category": "USA",
+    "latitude": 46.439444,
+    "longitude": -114.226944
+   },
+   {
+    "id": "S0575",
+    "category": "USA",
+    "latitude": 40.376667,
+    "longitude": -105.595556
+   },
+   {
+    "id": "S0437",
+    "category": "USA",
+    "latitude": 38.918056,
+    "longitude": -114.956944
+   },
+   {
+    "id": "S0032",
+    "category": "USA",
+    "latitude": 30.503333,
+    "longitude": -98.419444
+   },
+   {
+    "id": "S0011",
+    "category": "USA",
+    "latitude": 29.628056,
+    "longitude": -99.180556
+   },
+   {
+    "id": "S0036",
+    "category": "USA",
+    "latitude": 30.595833,
+    "longitude": -103.923056
+   },
+   {
+    "id": "S0644",
+    "category": "USA",
+    "latitude": 41.074167,
+    "longitude": -106.131111
+   },
+   {
+    "id": "S0237",
+    "category": "USA",
+    "latitude": 36.182222,
+    "longitude": -115.502222
+   },
+   {
+    "id": "S0830",
+    "category": "USA",
+    "latitude": 43.838611,
+    "longitude": -110.501667
+   },
+   {
+    "id": "S0215",
+    "category": "USA",
+    "latitude": 35.779722,
+    "longitude": -106.794444
+   },
+   {
+    "id": "S0811",
+    "category": "USA",
+    "latitude": 43.711667,
+    "longitude": -103.443333
+   },
+   {
+    "id": "S0594",
+    "category": "USA",
+    "latitude": 40.601667,
+    "longitude": -111.051944
+   },
+   {
+    "id": "S0810",
+    "category": "USA",
+    "latitude": 43.707222,
+    "longitude": -110.718889
+   },
+   {
+    "id": "S0463",
+    "category": "USA",
+    "latitude": 39.169167,
+    "longitude": -114.971667
+   },
+   {
+    "id": "S0310",
+    "category": "USA",
+    "latitude": 37.358333,
+    "longitude": -108.499444
+   },
+   {
+    "id": "S0985",
+    "category": "USA",
+    "latitude": 46.778611,
+    "longitude": -104.583333
+   },
+   {
+    "id": "S0485",
+    "category": "USA",
+    "latitude": 39.35,
+    "longitude": -113.366667
+   },
+   {
+    "id": "S0358",
+    "category": "USA",
+    "latitude": 38.002778,
+    "longitude": -105.056111
+   },
+   {
+    "id": "S0279",
+    "category": "USA",
+    "latitude": 36.809722,
+    "longitude": -107.476389
+   },
+   {
+    "id": "S0047",
+    "category": "USA",
+    "latitude": 31.370278,
+    "longitude": -111.014444
+   },
+   {
+    "id": "S0098",
+    "category": "USA",
+    "latitude": 33.350556,
+    "longitude": -105.676389
+   },
+   {
+    "id": "S0867",
+    "category": "USA",
+    "latitude": 44.26,
+    "longitude": -121.130278
+   },
+   {
+    "id": "S0093",
+    "category": "USA",
+    "latitude": 33.048056,
+    "longitude": -101.085
+   },
+   {
+    "id": "S0462",
+    "category": "USA",
+    "latitude": 39.164167,
+    "longitude": -117.821944
+   },
+   {
+    "id": "S0401",
+    "category": "USA",
+    "latitude": 38.567778,
+    "longitude": -105.983056
+   },
+   {
+    "id": "S0042",
+    "category": "USA",
+    "latitude": 30.986111,
+    "longitude": -101.1575
+   },
+   {
+    "id": "S0523",
+    "category": "USA",
+    "latitude": 39.661111,
+    "longitude": -107.78
+   },
+   {
+    "id": "S0806",
+    "category": "USA",
+    "latitude": 43.639722,
+    "longitude": -110.766111
+   },
+   {
+    "id": "S0213",
+    "category": "USA",
+    "latitude": 35.686667,
+    "longitude": -105.860278
+   },
+   {
+    "id": "S0715",
+    "category": "USA",
+    "latitude": 42.096667,
+    "longitude": -119.666111
+   },
+   {
+    "id": "S0240",
+    "category": "USA",
+    "latitude": 36.228333,
+    "longitude": -81.298889
+   },
+   {
+    "id": "S0799",
+    "category": "France",
+    "latitude": 43.578,
+    "longitude": 3.716
+   },
+   {
+    "id": "S0953",
+    "category": "USA",
+    "latitude": 45.617222,
+    "longitude": -113.968056
+   },
+   {
+    "id": "S0662",
+    "category": "USA",
+    "latitude": 41.308889,
+    "longitude": -107.573889
+   },
+   {
+    "id": "S0275",
+    "category": "USA",
+    "latitude": 36.788611,
+    "longitude": -112.304444
+   },
+   {
+    "id": "S0672",
+    "category": "USA",
+    "latitude": 41.419722,
+    "longitude": -95.850833
+   },
+   {
+    "id": "S0075",
+    "category": "USA",
+    "latitude": 32.754167,
+    "longitude": -96.132778
+   },
+   {
+    "id": "S1015",
+    "category": "USA",
+    "latitude": 48.345833,
+    "longitude": -116.230556
+   },
+   {
+    "id": "S0807",
+    "category": "USA",
+    "latitude": 43.679444,
+    "longitude": -109.611111
+   },
+   {
+    "id": "S0495",
+    "category": "USA",
+    "latitude": 39.456667,
+    "longitude": -108.788889
+   },
+   {
+    "id": "S0728",
+    "category": "USA",
+    "latitude": 42.246944,
+    "longitude": -118.945833
+   },
+   {
+    "id": "S1010",
+    "category": "USA",
+    "latitude": 47.988889,
+    "longitude": -114.323056
+   },
+   {
+    "id": "S0009",
+    "category": "USA",
+    "latitude": 29.556944,
+    "longitude": -97.683889
+   },
+   {
+    "id": "S1019",
+    "category": "USA",
+    "latitude": 48.405833,
+    "longitude": -114.701944
+   },
+   {
+    "id": "S0815",
+    "category": "France",
+    "latitude": 43.7417,
+    "longitude": 3.5944
+   }
+  ]
+ },
+ "task_name": "LFMC_3_autres_sites",
+ "task_type": "point"
+}

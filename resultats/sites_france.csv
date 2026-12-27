@@ -1,0 +1,40 @@
+site,dep,especes,sol,visites,secs,pct,biais,encore
+Bois Sauvage,Ardèche,Buxus sempervirens / Coronilla emerus,Woody Savannas,95,25,100.0,26.406493107793434,both
+Boussal,Lozère,Calluna vulgaris / Genista purgens,Mixed Forests,244,46,100.0,30.59155918961132,both
+Le Bois Commun,Ardèche,Erica scoparia / Arbutus unedo,Woody Savannas,166,11,100.0,0.3434747516784226,both
+Roc du Bajanet,Gard,Erica scoparia / Erica cinerea,Evergreen Needleleaf Forests,276,86,100.0,13.114498040080331,both
+Le Vigné,Pyrénées-Orientales,Cistus monspeliensis / Juniperus oxycedrus,Urban and Built-up Lands,337,164,98.78048780487805,15.133863219129374,both
+Puechabon,Hérault,Buxus sempervirens / Quercus ilex,Evergreen Needleleaf Forests,97,42,73.80952380952381,12.101618275722961,both
+Rocher rond,Drôme,Genista scorpius / Quercus pubescens,Woody Savannas,299,175,70.28571428571428,7.221356764447304,both
+Lancone B,Haute-Corse,Cistus monspeliensis / Erica arborea,Evergreen Needleleaf Forests,154,113,69.91150442477876,22.04087719053064,both
+Puechabon 7,Hérault,Buxus sempervirens / Quercus ilex,Evergreen Needleleaf Forests,54,25,68.0,12.720863933178139,both
+Puechabon 6,Hérault,Buxus sempervirens / Quercus ilex,Evergreen Needleleaf Forests,29,5,60.0,6.280903391453727,--
+Le Mas Péricot,Pyrénées-Orientales,Cistus monspeliensis / Erica arborea,Evergreen Needleleaf Forests,360,243,58.8477366255144,13.324346392293275,second
+Puechabon 2,Hérault,Buxus sempervirens / Quercus ilex,Evergreen Needleleaf Forests,29,14,57.14285714285714,11.158530296686736,both
+Les Pailles,Alpes-de-Haute-Provence,Genista cinerea / Buxus sempervirens,Woody Savannas,272,75,56.00000000000001,6.520839891202773,first
+Bonifatu,Haute-Corse,Erica arborea / Cistus monspeliensis,Woody Savannas,318,225,54.666666666666664,16.041689895001863,second
+Peyrasse,Vaucluse,Rosmarinus officinalis / Quercus ilex,Woody Savannas,352,215,52.093023255813954,8.234886898401175,first
+Mur de la Peste,Vaucluse,Quercus coccifera / Quercus ilex,Savannas,333,247,50.607287449392715,5.618758618910094,first
+Bas Col,Hautes-Alpes,Genista cinerea / Cytisus sessiliflora,Mixed Forests,209,2,50.0,-26.92607744067356,--
+Laquina D,Var,Arbutus unedo / Erica arborea,Evergreen Broadleaf Forests,139,14,50.0,-12.607372432616646,second
+Laquina B,Var,Arbutus unedo / Erica arborea,Evergreen Needleleaf Forests,137,29,44.827586206896555,-7.478731211781607,none
+Le Bas de Courbezou,Hérault,Juniperus oxycedrus / Cytisus scoparius,Evergreen Needleleaf Forests,231,9,44.44444444444444,-16.743896168122447,--
+Lou Lambert,Alpes-Maritimes,Juniperus oxycedrus / Rosmarinus officinalis,Woody Savannas,336,193,43.005181347150256,12.103679674978912,none
+Le Chemin des Bornes,Aude,Cistus monspeliensis / Erica scoparia,Evergreen Broadleaf Forests,344,135,42.96296296296296,1.5140570199305612,none
+Le Télégraphe,Gard,Cistus albidus / Quercus ilex,Savannas,338,268,30.597014925373134,12.652522627853017,none
+Quilico,Haute-Corse,Cistus monspeliensis / Erica arborea,Grasslands,354,239,27.615062761506277,5.000134743371275,none
+Les Adrechs,Alpes-de-Haute-Provence,Rosmarinus officinalis / Genista cinerea,Grasslands,326,130,22.30769230769231,-4.038198441350773,none
+Col de Nouvelle,Aude,Rosmarinus officinalis / Quercus coccifera,Savannas,350,152,20.394736842105264,-4.044502201556585,none
+FD Ospédale Albarellu,Corse-du-Sud,Arbutus unedo / Cistus salviifolius,Evergreen Needleleaf Forests,149,29,13.793103448275861,-13.013740692620445,none
+Salario,Corse-du-Sud,Cistus monspeliensis / Erica arborea,Evergreen Needleleaf Forests,356,264,12.121212121212121,3.1497571076735875,none
+Le Castellet,Var,Cistus monspeliensis / Erica arborea,Woody Savannas,355,268,10.820895522388058,4.4425134808398,none
+Le Haras du Rastéou,Var,Cistus albidus / Quercus ilex,Woody Savannas,359,195,10.76923076923077,-2.238453716718403,none
+Barbossi,Alpes-Maritimes,Cistus monspeliensis / Acacia dealbata,Woody Savannas,350,229,10.043668122270741,0.6372926577963907,none
+Les Canebiers,Alpes-Maritimes,Cistus albidus / Calicotome spinosa,Woody Savannas,344,241,8.71369294605809,3.956308259343697,none
+Lamanon,Bouches-du-Rhône,Buxus sempervirens / Quercus ilex,Evergreen Needleleaf Forests,67,46,8.695652173913043,-3.178800647643009,none
+Lecci,Corse-du-Sud,Erica arborea / Cistus monspeliensis,Evergreen Needleleaf Forests,135,123,8.130081300813007,11.622298397960403,none
+La Charlotte,Bouches-du-Rhône,Rosmarinus officinalis / Quercus coccifera,Savannas,356,265,7.9245283018867925,-0.021664732850338757,none
+Le Romaron,Bouches-du-Rhône,Rosmarinus officinalis / Quercus coccifera,Savannas,350,242,6.6115702479338845,-6.745607309647309,none
+FD Valle Mala,Corse-du-Sud,Erica arborea / Arbutus unedo,Evergreen Needleleaf Forests,353,144,6.25,-10.670210864789922,none
+La Carrière du Juge,Var,Cistus monspeliensis / Cistus albidus,Woody Savannas,349,170,2.3529411764705883,-17.38318334582109,none
+Le Puits de l Aven,Hérault,Cistus albidus / Quercus coccifera,Grasslands,346,204,1.4705882352941175,-15.509446267118456,none

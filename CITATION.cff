@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with Globe-LFMC 2.0 and Duarte Rojas et al. (2026)."
+title: "Code for site-adaptive conformal calibration of satellite live fuel moisture estimates for wildfire monitoring"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Jarboui
+    given-names: Lina
+    affiliation: "Univ. Grenoble Alpes, CNRS, Grenoble INP-UGA, TIMC (UMR 5525)"
+    orcid: "https://orcid.org/0000-0001-7984-4633"
+repository-code: "https://github.com/LINAJARB/site-adaptive-lfmc"

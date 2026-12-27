@@ -1,0 +1,12 @@
+# public inputs, too large for the repository (see README)
+raw/Globe-LFMC-2_0_final.xlsx
+raw/duarte_2026.zip
+raw/predicciones_cv_parte*.zip
+raw/codigo_lfmc.zip
+# rebuilt by run_all.py
+data/
+article/
+__pycache__/
+*.pyc
+.venv/
+.spyproject/
