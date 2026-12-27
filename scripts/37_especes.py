@@ -8,7 +8,7 @@ ep = mod("26_europe_principal"); S = 79
 M = pd.read_csv(os.path.join(ICI, "donnees_derivees", "mediterranee_modis.csv.gz"), parse_dates=["date"]); M = M[~M.country.isin(EXCLUS)].reset_index(drop=True); M["sid"] = M.country + "|" + M.site.astype(str); M["b"] = np.floor(M.lat).astype(int).astype(str) + "_" + np.floor(M.lon).astype(int).astype(str)
 X = pd.read_excel(os.path.join(RAW, "Globe-LFMC-2_0_final.xlsx"), sheet_name=None, nrows=2); f = [k for k, v in X.items() if "Species collected" in v][0]
 X = pd.read_excel(os.path.join(RAW, "Globe-LFMC-2_0_final.xlsx"), sheet_name=f, usecols=["Site name", "Country", "Sampling date (YYYYMMDD)", "Species collected", "IGBP Land Cover"]); X = X[X.Country.isin(M.country.unique())]; X["sid"] = X.Country + "|" + X["Site name"].astype(str); X["date"] = pd.to_datetime(X["Sampling date (YYYYMMDD)"].astype(str).str[:10], format="mixed"); X["sp"] = X["Species collected"]
-nb = X.groupby("sp").sid.nunique(); garde = [s for s in X.sp.value_counts().index if nb[s] >= 3][:40]
+nb = X.groupby("sp").sid.nunique(); garde = [s for s in X.sp.value_counts().sort_index().sort_values(ascending=False, kind="stable").index if nb[s] >= 3][:40]
 A = pd.get_dummies(X.sp.where(X.sp.isin(garde))).astype(float); A.columns = ["sp_%d" % i for i in range(A.shape[1])]; A["sid"], A["date"] = X.sid.values, X.date.values; A = A.groupby(["sid", "date"]).mean()
 B = pd.get_dummies(X["IGBP Land Cover"]).astype(float); B.columns = ["sol_%d" % i for i in range(B.shape[1])]; B["sid"] = X.sid.values; B = B.groupby("sid").max()
 M = M.join(A, on=["sid", "date"]).join(B, on="sid"); SP = [c for c in M if c.startswith(("sp_", "sol_"))]; print("especes", len(garde), "sans correspondance %.3f" % M.sp_0.isna().mean()); M[SP] = M[SP].fillna(0)
