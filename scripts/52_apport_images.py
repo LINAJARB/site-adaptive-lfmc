@@ -63,7 +63,7 @@ def juge():
             print(zone, v, "juge", flush=True)
     pd.set_option("display.width", 300); R = pd.concat(R); T = pd.concat(T); P = pd.DataFrame(P)
     for n, d in (("apport_toutes", R), ("apport_tirages", T), ("apport_differences", P)): d.to_csv(os.path.join(RES, n + ".csv"), index=False)
-    print(R.round(1).to_string()); print(T.groupby(["zone", "version", "entrees", "controles"])[["non", "sites", "faux", "clairs", "evitees"]].median().round(1).to_string()); print(P.to_string())
+    print(R.round(1).to_string()); print(T.groupby(["zone", "version", "entrees", "controles"])[["non", "sites", "faux", "clairs", "evitees"]].quantile(.5, interpolation="higher").round(1).to_string()); print(P.to_string())
 if __name__ == "__main__":
     for v in ("article", "strict"):
         for zone in ("europe", "californie"): construit(zone, v, ("meteo", "images"))

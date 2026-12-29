@@ -22,7 +22,7 @@ for bloc, m, lignes in (("Proposed rule", "regle", (("toutes", "all"), ("un_sur_
 ecrit("tab_feedback", o)
 F = L("marge_suivie_egal").set_index("zone"); ecrit("tab_equal", ["%s & %.1f & %.1f & %d & %d & %d & %d & %.1f & %.1f\\\\" % ((z,) + tuple(F.loc[z, ["clairs", "ind_clairs", "non", "ind_non", "non_sec", "ind_non_sec", "faux", "ind_faux"]])) for z in Z])
 o = []
-for g, nom in (("avec passe", "Own record"), ("sans passe", "No record")):
+for g, nom in (("avec passe", "Ten visits or more"), ("sans passe", "Fewer than ten")):
     t = X[X.groupe == g]
     for i, z in enumerate(Z): o.append("%s & %s & %d & %s & %s\\\\" % (nom if i == 0 else "", z, un(z, "regle", t).sites, " & ".join("%d" % un(z, m, t).non for m, _ in NOM), " & ".join("%.1f" % un(z, m, t).clairs for m, _ in NOM)))
     if g == "avec passe": o.append("\\midrule")
