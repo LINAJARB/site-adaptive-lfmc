@@ -1,5 +1,5 @@
 """Tableaux LaTeX des marges, ecrits dans article/."""
-import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import os, re, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from commun import *
 A = os.path.join(ICI, "article"); L = lambda n: pd.read_csv(os.path.join(RES, n + ".csv")); Z = ["France", "Spain", "California", "Interior West", "Texas"]
 def ecrit(n, lignes): open(os.path.join(A, n + ".tex"), "w", encoding="utf-8").write("\n".join(lignes) + "\n\\bottomrule\n")
@@ -12,14 +12,24 @@ for z in Z:
     if z != "Texas": o.append("\\addlinespace[2pt]" if z != "California" else "\\midrule")
 ecrit("tab_margins", o); ecrit("tab_published", ["%s & %s\\\\" % (nom, ligne(un("California, published", m))) for m, nom in NOM])
 S3 = ("depart", "standard_suivie", "commune_suivie", "regle"); ecrit("tab_start", ["%s & %d & %s & %s\\\\" % (z, un(z, "depart").sites, " & ".join("%d" % un(z, m).non for m in S3), " & ".join("%.1f" % un(z, m).clairs for m in S3)) for z in Z])
-T_ = L("visites_sautees").set_index(["zone", "controles", "marge"]); o = []
+T_ = L("visites_sautees").set_index(["zone", "controles", "marge"]); P_ = L("mesure_plafonnee").set_index(["zone", "controles", "solution"]); o = []
 def sautees(z, m, c):
-    if c in ("toutes", "aucun"): q = un(z, {"regle": "regle" if c == "toutes" else "aucun", "suivie_carte": "carte_aucun", "mesure": "mesure_aucun"}[m]); return "%d & %.0f & %.0f" % (q.non, q.clairs, q.evitees)
-    q = T_.loc[(z, c, "carte" if m == "suivie_carte" else m)]; return "%d (%d--%d) & %.0f & %.0f" % (q.non_med, q.non_bas, q.non_haut, q.clairs_med, q.evitees_med)
-for bloc, m, lignes in (("Proposed rule", "regle", (("toutes", "all"), ("un_sur_deux", "one in two"), ("un_sur_cinq", "one in five"), ("aucun", "none"))), ("Map, own margin", "suivie_carte", (("un_sur_cinq", "one in five"), ("aucun", "none"))), ("Last field value", "mesure", (("un_sur_cinq", "one in five"), ("aucun", "none")))):
-    for i, (c, nom) in enumerate(lignes): o.append("%s & %s & %s\\\\" % (bloc if i == 0 else "", nom, " & ".join(sautees(z, m, c) for z in ("France", "California", "Interior West"))))
-    if m != "mesure": o.append("\\addlinespace[2pt]")
+    n = un(z, "regle").sites_sec
+    if m == "mesure_21":
+        q = P_.loc[(z, c, m)]; s = "%d" % q.non_med if c in ("toutes", "aucun") else "%d (%d--%d)" % (q.non_med, q.non_bas, q.non_haut); return "%s & %d/%d & %.1f & %.0f & %.0f" % (s, q.non_sec_med, n, q.faux_med, q.clairs_med, q.evitees_med)
+    if c in ("toutes", "aucun"): q = un(z, {"regle": "regle" if c == "toutes" else "aucun", "suivie_carte": "carte_aucun", "mesure": "mesure_aucun"}[m]); return "%d & %d/%d & %.1f & %.0f & %.0f" % (q.non, q.non_sec, n, q.faux, q.clairs, q.evitees)
+    q = T_.loc[(z, c, "carte" if m == "suivie_carte" else m)]; return "%d (%d--%d) & %d/%d & %.1f & %.0f & %.0f" % (q.non_med, q.non_bas, q.non_haut, q.non_sec_med, n, q.faux_med, q.clairs_med, q.evitees_med)
+DEUX = (("un_sur_cinq", "1 in 5"), ("aucun", "none")); BLOCS = (("Proposed rule", "regle", (("toutes", "all"), ("un_sur_deux", "1 in 2")) + DEUX), ("Map, own margin", "suivie_carte", DEUX), ("Last field value, 21 days", "mesure_21", DEUX), ("Last field value", "mesure", DEUX))
+for z in ("France", "California", "Interior West"):
+    lignes = [(bloc if i == 0 else "", nom, sautees(z, m, c)) for bloc, m, cs in BLOCS for i, (c, nom) in enumerate(cs)]
+    for i, (bloc, nom, v) in enumerate(lignes): o.append("%s & %s & %s & %s\\\\" % (z if i == 0 else "(%d sites)" % un(z, "regle").sites if i == 1 else "", bloc, nom, v))
+    if z != "Interior West": o.append("\\midrule")
 ecrit("tab_feedback", o)
+o = []
+for z in Z:
+    for i, (m, nom) in enumerate((("regle", "Proposed rule"), ("mesure_21", "Last field value, 21 days"), ("mesure_35", "35 days"), ("mesure_60", "60 days"), ("mesure", "no age limit"))): q, r = P_.loc[(z, "toutes", m)], P_.loc[(z, "un_sur_cinq", m)]; o.append("%s & %s & %d & %.0f & %d (%d--%d) & %.1f & %.0f & %.0f\\\\" % ("%s (%d)" % (z, un(z, "regle").sites) if i == 0 else "", nom, q.non_med, q.clairs_med, r.non_med, r.non_bas, r.non_haut, r.faux_med, r.clairs_med, r.evitees_med))
+    if z != "Texas": o.append("\\addlinespace[2pt]")
+ecrit("tab_capped", o)
 F = L("marge_suivie_egal").set_index("zone"); ecrit("tab_equal", ["%s & %.1f & %.1f & %d & %d & %d & %d & %.1f & %.1f\\\\" % ((z,) + tuple(F.loc[z, ["clairs", "ind_clairs", "non", "ind_non", "non_sec", "ind_non_sec", "faux", "ind_faux"]])) for z in Z])
 o = []
 for g, nom in (("avec passe", "Ten visits or more"), ("sans passe", "Fewer than ten")):
@@ -63,3 +73,17 @@ ecrit("tab_past_rule", ["%s & %s & %d & %d & %d & %.1f & %d & %.0f & %d\\\\" % (
 _f = L("standard_choisi_passe").set_index("zone"); ecrit("tab_equal_past", ["%s & %.1f & %.1f & %.1f & %d & %d & %.1f & %.1f\\\\" % (z, q.niveau, q.clairs, q.regle_clairs, q.non, q.regle_non, q.faux, q.regle_faux) for z in Z for q in (_f.loc[z],)])
 _g = L("choix_modeles_passes").set_index(["reglage", "valeur", "controles", "zone"]); ecrit("tab_inner", ["%s & %s\\\\" % (n, " & ".join("%.1f & %d & %d & %.1f" % (_g.loc[(r, v, "toutes", z)].rmse, _g.loc[(r, v, "toutes", z)].non, _g.loc[(r, v, "aucun", z)].non, _g.loc[(r, v, "aucun", z)].clairs) for z in ("France", "California"))) for r, v, n in (("carte", 0, "Map, own margin"), ("poids", .25, "$\\omega=0.25$"), ("poids", .5, "$\\omega=0.50$"), ("poids", .75, "$\\omega=0.75$ (this study)"), ("poids", 1, "$\\omega=1$"), ("age", 10, "$A=10$ days"), ("age", 21, "$A=21$ days (this study)"), ("age", 35, "$A=35$ days"), ("age", 60, "$A=60$ days"))])
 print("tableaux ecrits")
+# marge empruntee aux autres sites (script 57)
+_e = L("marge_empruntee").set_index(["zone", "version", "controles"]); _d = L("marge_empruntee_differences").set_index(["zone", "controles"]); _p = P_; o = []
+for z in Z:
+    r0, r5 = _p.loc[(z, "toutes", "regle")], _p.loc[(z, "un_sur_cinq", "regle")]
+    for i, (nom, a, b) in enumerate((("Proposed rule", r0, r5), ("Borrowed margin, same estimate", _e.loc[(z, "regle", "toutes")], _e.loc[(z, "regle", "un_sur_cinq")]), ("Borrowed margin, map alone", _e.loc[(z, "carte", "toutes")], _e.loc[(z, "carte", "un_sur_cinq")]))): o.append("%s & %s & %d & %.1f & %.0f & %d (%d--%d) & %.1f & %.0f & %.0f\\\\" % ("%s (%d)" % (z, un(z, "regle").sites) if i == 0 else "", nom, a.non_med, a.faux_med, a.clairs_med, b.non_med, b.non_bas, b.non_haut, b.faux_med, b.clairs_med, b.evitees_med))
+    if z != "Texas": o.append("\\addlinespace[2pt]")
+ecrit("tab_borrowed", o); _s = lambda v: re.sub(r"-(?=\d)", "$-$", v)
+ecrit("tab_borrowed_gain", ["%s & %s\\\\" % (z, " & ".join(_s(_d.loc[(z, c)][k]) for c in ("toutes", "un_sur_cinq") for k in ("non", "clairs"))) for z in Z])
+# autres dates, modeles reentraines (script 56)
+_a = L("autres_dates_completes"); o = []
+for z in ("France", "Spain", "California"):
+    for i, an in enumerate(sorted(_a[_a.zone == z].date.unique())): q = lambda s, c="toutes": _a[(_a.zone == z) & (_a.date == an) & (_a.solution == s) & (_a.controles == c)].iloc[0]; s, r, k = q("standard95"), q("regle"), q("regle", "un_sur_cinq"); o.append("%s & %d & %.1f & %d/%d & %.1f & %.1f & %d/%d & %.1f & %.1f & %d & %.0f\\\\" % (z if i == 0 else "", an, s.ratees, s.non, s.sites, s.faux, s.clairs, r.non, r.sites, r.faux, r.clairs, k.non, k.evitees))
+    if z != "California": o.append("\\addlinespace[2pt]")
+ecrit("tab_full_dates", o)

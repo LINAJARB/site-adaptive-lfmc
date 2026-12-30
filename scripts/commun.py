@@ -6,7 +6,7 @@ for d in (DATA, RES, FIG): os.makedirs(d, exist_ok=True)
 ALPHA, SEUIL, NMIN = 0.10, 0.80, 20      # intervalle a 90 %, site mal couvert sous 80 %, visites minimales
 LIGNEUX = ["Tree", "Shrub", "Small tree", "Large shrub", "Shrub/Small tree", "Subshrub"]
 MED = ["France", "Spain", "Italy", "Tunisia", "Portugal", "Türkiye"]
-EXCLUS = ["Israel"]                      # pays non retenu, a declarer dans l'article
+EXCLUS = ["Israel"]                      # hors de la zone d'etude
 
 def rang(q, b=.10):
     """Valeur de rang (n + 1)(1 - b) parmi n valeurs, infinie quand ce rang depasse n (pas assez de sites pour conclure)."""

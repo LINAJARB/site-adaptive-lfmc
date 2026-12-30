@@ -15,7 +15,7 @@ T = pd.DataFrame(L).sort_values(["pct", "site"], ascending=[False, True]); T.to_
 z = T[T.secs >= 10]; print("rho part ratee et erreur moyenne %.2f" % spearmanr(z.pct, z.biais)[0])
 SOL = {"Urban and Built-up Lands": "Built-up"}
 with open(os.path.join(ICI, "article", "tab_sites.tex"), "w", encoding="utf-8") as f:
-    for r in T.itertuples(): f.write("%s & %s & \\emph{%s} & %s & %d & %s & %.0f\\\\\n" % (r.site, r.dep, r.especes.replace(" / ", "}, \\emph{"), SOL.get(r.sol, r.sol), r.secs, "%.0f" % r.pct if r.pct == r.pct else "--", round(r.biais) + 0.))
+    for r in T.itertuples(): f.write("%s & %s & \\emph{%s} & %s & %d & %s & %.0f\\\\\n" % (r.site.replace("Puechabon", "Puéchabon").replace("de l Aven", "de l'Aven"), r.dep, r.especes.replace(" / ", "}, \\emph{"), SOL.get(r.sol, r.sol), r.secs, "%.0f" % r.pct if r.pct == r.pct else "--", round(r.biais) + 0.))
 def rec(h): f = h.a > .5; return "%d/%d %d/%d rho %.2f" % ((f & (h.b > .5)).sum(), f.sum(), (~f & (h.b > .5)).sum(), (~f).sum(), spearmanr(h.a, h.b)[0])
 gr = [s for s in H.index if s.split("|")[1] in ("Boussal", "Bois Sauvage", "Le Bois Commun", "Roc du Bajanet")]; print("recurrence", rec(H), "| sans X", rec(H.drop("France|Le Vigné")), "| sans groupe", rec(H.drop(gr)), "retires", len(gr))
 # part acceptee

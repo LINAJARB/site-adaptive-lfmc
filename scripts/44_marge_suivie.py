@@ -9,9 +9,9 @@ from commun import *
 from scipy.stats import binomtest
 def mod(n): sp = importlib.util.spec_from_file_location(n, os.path.join(os.path.dirname(os.path.abspath(__file__)), n + ".py")); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 POIDS, AGE, PAS, CIBLE, S, G, MINS = .75, 21, 5., .05, 79, .8, 5
-def marche(p, y, j, n0, q0, m0=0., poids=POIDS, age=AGE, mode="regle", pas=PAS, cible=CIBLE, tau=S, vu=None, delai=1):
+def marche(p, y, j, n0, q0, m0=0., poids=POIDS, age=AGE, mode="regle", pas=PAS, cible=CIBLE, tau=S, vu=None, delai=1, plafond=None):
     """Un site, visites dans l'ordre. p : carte, y : terrain, j : jours, n0 : premiere visite jugee, q0 et m0 : marges de depart de l'estimation choisie et de la carte.
-    mode : regle (complete), corrigee, carte ou mesure (une seule marge). delai : age minimal (jours) d'une mesure pour etre connue.
+    mode : regle (complete), corrigee, carte ou mesure (une seule marge). delai : age minimal (jours) d'une mesure pour etre connue. plafond : au-dela de cet age (jours), ou sans mesure, la place est a verifier (sert a la derniere mesure, script 55).
     vu(i) : la visite i est faite meme si la place est declaree humide avec marge (None : toutes les visites sont faites). Renvoie estimation, estimation - limite basse, visites faites."""
     n = len(p); p, y, j = [np.asarray(v).tolist() for v in (p, y, j)]; est, q, qe, qm, faite, a, dern = [0.] * n, [np.nan] * n, [0.] * n, [0.] * n, [True] * n, 0, -1
     for t in range(n):
@@ -24,6 +24,7 @@ def marche(p, y, j, n0, q0, m0=0., poids=POIDS, age=AGE, mode="regle", pas=PAS, 
         if t >= n0:
             q[t] = q0
             if mode == "regle" and (dern < 0 or j[t] - j[dern] > age): q[t] = max(q0, est[t] - p[t] + m0)
+            if plafond is not None and (dern < 0 or j[t] - j[dern] > plafond): q[t] = 1e6
             faite[t] = vu is None or est[t] - q[t] < tau or vu(t)
     return np.array(est, float), np.array(q, float), np.array(faite, bool)
 def trie(x): return x.sort_values(["sid", "date"]).reset_index(drop=True)

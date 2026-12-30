@@ -61,12 +61,15 @@ File names and comments inside the scripts are in French. The table below gives 
 | `48_images_disponibles` | whole test repeated with the images and weather available at decision time |
 | `49_verifications` | 100 draws of skipped visits, block bootstrap intervals, standard margin chosen on the past |
 | `51_effort_egal`, `53_effort_egal_intervalles` | comparison at equal field effort |
+| `54_mesure_sans_carte`, `55_mesure_plafonnee` | last field value without any map, then with a limit on its age (21, 35 and 60 days), gain from images with completed composites |
+| `56_autres_dates_completes` | main test at five later dates, models trained again before each date |
+| `57_marge_empruntee` | online margin borrowed from the recent errors of other sites, adapted from Tu and Giesecke (2026) |
 | `52_apport_images` | weather, images, both, calendar or usual season as source of the estimate |
 | `40_tableaux`, `29_figures_finales` | LaTeX tables and figures |
 
 ## Data and credits
 
-- **Globe-LFMC 2.0**: Yebra et al. (2024), [doi:10.1038/s41597-024-03159-6](https://doi.org/10.1038/s41597-024-03159-6). To be cited with any reuse of the tables. The 30 Israeli sites of the database are not used in training, calibration or evaluation of the European models.
+- **Globe-LFMC 2.0**: Yebra et al. (2024), [doi:10.1038/s41597-024-03159-6](https://doi.org/10.1038/s41597-024-03159-6). To be cited with any reuse of the tables. The study covers the Mediterranean region and the United States. The Mediterranean model is trained on records of five countries (France, Spain, Italy, Tunisia and Türkiye).
 - **Weather-based estimates for the United States**: Duarte Rojas et al. (2026), data under CC BY 4.0, code under MIT. Their models were trained by their authors.
 - **MODIS MOD09A1 v061**: NASA, obtained from the ORNL DAAC web service.
 
