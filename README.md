@@ -26,7 +26,7 @@ python run_all.py
 
 In Spyder, open `run_all.py` and press F5.
 
-The full run takes about 3 h 30, without GPU or internet access. The versions used for the paper are listed in `versions_testees.txt`. The tables in `resultats/` are those of the paper, so `git diff resultats` after a run shows any difference.
+The full run takes about 6 hours on a laptop, without GPU or internet access. The versions used for the paper are listed in `versions_testees.txt`. The tables in `resultats/` are those of the paper, so `git diff resultats` after a run shows any difference.
 
 ## Layout
 

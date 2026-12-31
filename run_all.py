@@ -1,4 +1,4 @@
-"""Refait tout, dans l'ordre. Sous Spyder : ouvrir ce fichier et appuyer sur F5. Compter environ 4 h 50."""
+"""Refait tout, dans l'ordre. Sous Spyder : ouvrir ce fichier et appuyer sur F5. Compter environ 6 h."""
 import os, subprocess, sys, time, zipfile
 ici = os.path.dirname(os.path.abspath(__file__))
 # Reunit les fichiers telecharges un par un sur Zenodo (10.5281/zenodo.24986238) dans raw/duarte_2026.zip

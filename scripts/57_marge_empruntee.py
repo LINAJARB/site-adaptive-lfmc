@@ -61,7 +61,7 @@ def ecarts(CH):
             L.append(o); print(o, flush=True)
     pd.DataFrame(L).to_csv(os.path.join(RES, "marge_empruntee_differences.csv"), index=False)
 if __name__ == "__main__":
-    t0 = time.time(); prepare(); P = Pool(2)
+    t0 = time.time(); prepare(); P = Pool(2, initializer=prepare)   # sous Windows, chaque processus doit charger les donnees lui-meme
     A = pd.DataFrame(P.map(passe, [(z, v, w, g, q) for z in sorted(X, key=lambda z: -len(X[z][1])) for v in ("carte", "regle") for w in (30, 90, 365) for g in (.005, .01, .02, .05) for q in (.4, .5, .6)], chunksize=1)); A.to_csv(os.path.join(RES, "emprunt_choix.csv"), index=False)
     B = A.groupby(["version", "fen", "gamma", "zone"])[["non", "clairs", "faux"]].mean().groupby(["version", "fen", "gamma"]).mean(); print(B.round(1).to_string(), "%.0f s" % (time.time() - t0), flush=True); CH = {}
     for v in ("carte", "regle"): b = B.loc[v]; CH[v] = b[b.non <= b.non.min() + 1].clairs.idxmax()
